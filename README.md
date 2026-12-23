@@ -28,10 +28,11 @@ cp -R korean-work-skills/skills/kr-business-email ~/.claude/skills/
 **ChatGPT**: `SKILL.md`에서 맨 위 `---` 두 줄 사이를 뺀 본문을 프로젝트 지침 칸에 붙여 넣으면 같은 규칙으로 씁니다.
 
 ## 유료 스킬 팩
-**직장인 문서 스킬 팩**은 이 메일 스킬에 4종을 더한 5종 구성입니다.
-- 더하는 스킬: 개조식 보고서, 회의록, 주간보고, 품의서(금액 자동 검산)
-- 함께 들어 있는 것: ChatGPT 지침판, 실행 예시 5쌍
-- 판매 페이지: https://kyoobaek.gumroad.com/l/korean-office-skills ($9, 국내 결제처는 준비 중)
+모두 Claude 스킬 + ChatGPT 지침판 + 실제 실행 예시가 들어 있습니다. 국내 결제처는 준비 중입니다.
+
+- **직장인 문서 스킬 팩** ($9): 이 메일 스킬에 개조식 보고서, 회의록, 주간보고, 품의서(금액 자동 검산)를 더한 5종 — https://kyoobaek.gumroad.com/l/korean-office-skills
+- **급여·세금 계산 스킬 팩** ($9): 원천징수 3.3%·8.8%, 4대보험, 연차, 퇴직금 계산 스크립트 4종(2027 요율, 출처 표기) — https://kyoobaek.gumroad.com/l/korean-payroll-tax-skills
+- **온라인 판매자 스킬 팩** ($9): 상세페이지, 상품명, 리뷰 답글, 블로그, 인스타 캡션 5종 + 광고 금지 표현 검사 스크립트 — https://kyoobaek.gumroad.com/l/korean-online-seller-skills
 
 ## 라이선스
 MIT 라이선스입니다. 이 저장소의 스킬은 자유롭게 쓰고, 고치고, 나눌 수 있습니다.
