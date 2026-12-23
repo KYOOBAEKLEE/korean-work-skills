@@ -31,7 +31,7 @@ cp -R korean-work-skills/skills/kr-business-email ~/.claude/skills/
 **직장인 문서 스킬 팩**은 이 메일 스킬에 4종을 더한 5종 구성입니다.
 - 더하는 스킬: 개조식 보고서, 회의록, 주간보고, 품의서(금액 자동 검산)
 - 함께 들어 있는 것: ChatGPT 지침판, 실행 예시 5쌍
-- 판매 페이지: 준비 중
+- 판매 페이지: https://kyoobaek.gumroad.com/l/korean-office-skills ($9, 국내 결제처는 준비 중)
 
 ## 라이선스
 MIT 라이선스입니다. 이 저장소의 스킬은 자유롭게 쓰고, 고치고, 나눌 수 있습니다.
